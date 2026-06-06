@@ -1,0 +1,18 @@
+# Web framework
+fastapi
+uvicorn[standard]
+
+# Database
+sqlalchemy
+psycopg2-binary
+alembic
+
+# Settings
+pydantic-settings
+
+# AI — Vector
+pgvector
+sentence-transformers
+
+# AI — LLM
+ollama

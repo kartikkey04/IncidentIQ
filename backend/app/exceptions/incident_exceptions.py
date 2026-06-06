@@ -1,0 +1,2 @@
+class IncidentNotFoundException(Exception):
+    pass

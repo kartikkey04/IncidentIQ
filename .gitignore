@@ -1,0 +1,25 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE and Editor configurations
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.swo
+
+# Sub-module ignores (these are also managed in subfolders)
+backend/venv/
+backend/.env
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+
+# Scratch scripts
+scratch/
+tmp/
+*.log
